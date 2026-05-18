@@ -71,5 +71,4 @@ I care a lot about understanding how real systems behave under scale — not jus
 # Contact
 
 * LinkedIn: https://linkedin.com/in/gurshameerjot-singh-06b086379
-* Instagram: https://instagram.com/gurshameerjot
 * Email: [gurshameerjot.singhmalhi@gmail.com](mailto:gurshameerjot.singhmalhi@gmail.com)
